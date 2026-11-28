@@ -1,0 +1,28 @@
+name: smart_app_updater_kit
+description: >-
+  Play Store native Flexible In-App Update and GitHub Release / v* tag
+  auto-updater with APK asset picker, calm dashboard banner, post-update
+  What's New detection, and Material 3 Update Center for Flutter (EN/Bangla).
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_app_updater_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: '>=1.1.0 <2.0.0'
+  in_app_update: ^4.2.3
+  package_info_plus: '>=8.0.0 <11.0.0'
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
